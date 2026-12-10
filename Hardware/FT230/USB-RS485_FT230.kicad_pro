@@ -662,7 +662,7 @@
       {
         "filename": "USB-RS485_FT230.kicad_sch",
         "name": "USB-RS485_FT230",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "7a18d8c0-7a21-44b3-8aed-74a9073f6e8e"
       }
     ],
     "used_designators": "",
@@ -671,7 +671,7 @@
   "sheets": [
     [
       "7a18d8c0-7a21-44b3-8aed-74a9073f6e8e",
-      "Root"
+      "USB-RS485_FT230"
     ]
   ],
   "text_variables": {},
